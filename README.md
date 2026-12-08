@@ -193,13 +193,9 @@ Trained checkpoints and per-seed prediction outputs are available from the corre
 
 ---
 
-## License and attribution
+## License
 
-- **Dataset.** TS-SatFire (Zhao, Gerard and Ban) is licensed CC BY 4.0 and is not redistributed here.
-- **Source code.** No code is copied from the TS-SatFire repository, which declares no license.
-- **Details.** See `docs/ATTRIBUTION.md`.
-
-A license for the PyroSTEF code itself has not been declared yet.
+This project is released under the [MIT License](LICENSE).
 
 ## Contact
 
