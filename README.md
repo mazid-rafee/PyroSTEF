@@ -24,8 +24,6 @@ The model has two stages:
 
    Here ℓ holds six trainable logits, s is a trainable scalar and p is a fixed linear prior over observation order that increases toward the most recent observation. Training starts from uniform weights. The fusion stage adds seven parameters, for 24,279,568 in total. A 2D head then predicts the progression probability map.
 
-The spatial backbone, composite loss and two-observation mean-pooling baseline follow the design of [SpaSE-UNet3D](https://doi.org/10.3390/s26165116); see [License and attribution](#license-and-attribution).
-
 ---
 
 ## Main results
@@ -197,7 +195,6 @@ Trained checkpoints and per-seed prediction outputs are available from the corre
 
 ## License and attribution
 
-- **Spatial backbone.** `src/wtp/models/spase_backbone.py` reimplements the SEUNet3D backbone from DeepFire-Forecaster, which is MIT-licensed (Copyright (c) 2026 Nikoloas Mavros). The MIT permission notice applies to the portions derived from that work. The learned temporal fusion (`src/wtp/models/recency_fusion.py`) is original to this project.
 - **Dataset.** TS-SatFire (Zhao, Gerard and Ban) is licensed CC BY 4.0 and is not redistributed here.
 - **Source code.** No code is copied from the TS-SatFire repository, which declares no license.
 - **Details.** See `docs/ATTRIBUTION.md`.
