@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyrostef"
+version = "1.0.0"
+description = "Spatiotemporal fusion of multispectral satellite observations and environmental context for wildfire progression forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch>=2.3",
+    "rasterio",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+pyrostef-train = "pyrostef.train:main"
+pyrostef-stats = "pyrostef.stats:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
